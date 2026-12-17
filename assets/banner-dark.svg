@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Strata Deck banner">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#151b26"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx="0.75" cy="0.5" r="0.6"><stop offset="0" stop-color="#5eead4" stop-opacity="0.22"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#glow)"/>
+<path d="M0 190 Q 320 156 640 190 T 1280 190" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 206 Q 320 175 640 206 T 1280 206" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 222 Q 320 194 640 222 T 1280 222" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 238 Q 320 213 640 238 T 1280 238" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 254 Q 320 232 640 254 T 1280 254" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 270 Q 320 251 640 270 T 1280 270" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 286 Q 320 270 640 286 T 1280 286" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 302 Q 320 289 640 302 T 1280 302" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<path d="M0 318 Q 320 308 640 318 T 1280 318" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.5"/>
+<g transform="translate(700,62) scale(1.0)">
+<rect x="0" y="0" width="525" height="200" rx="16" fill="#1d2430"/>
+<rect x="0" y="0" width="525" height="200" rx="16" fill="url(#sheen)"/>
+<rect x="18" y="18" width="96" height="55" rx="4" fill="#05070a" stroke="#2a3342" stroke-width="3"/>
+<rect x="26" y="28" width="62" height="5" rx="2.5" fill="#5eead4"/>
+<rect x="26" y="41" width="40" height="5" rx="2.5" fill="#a78bfa"/>
+<rect x="26" y="54" width="74" height="5" rx="2.5" fill="#fb923c"/>
+<circle cx="215" cy="48" r="30" fill="#e8ebf0" opacity="0.95"/><circle cx="215" cy="48" r="24" fill="#c9ced6"/><rect x="213" y="26" width="4" height="12" rx="2" fill="#5eead4"/>
+<rect x="14" y="92" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="14" y="92" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="84" y="92" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="84" y="92" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="154" y="92" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="154" y="92" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="224" y="92" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="224" y="92" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="14" y="142" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="14" y="142" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="84" y="142" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="84" y="142" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="154" y="142" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="154" y="142" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="224" y="142" width="62" height="42" rx="7" fill="#c9ced6"/><rect x="224" y="142" width="62" height="6" rx="3" fill="#e8ebf0" opacity="0.7"/>
+<rect x="300" y="0" width="2" height="200" fill="#0b0f14" opacity="0.9"/>
+<rect x="334.5" y="20" width="6" height="160" rx="3" fill="#07090c"/>
+<rect x="324" y="126" width="27" height="24" rx="5" fill="#e8ebf0"/><rect x="324" y="136" width="27" height="2.5" fill="#5eead4"/>
+<rect x="375" y="0" width="2" height="200" fill="#0b0f14" opacity="0.9"/>
+<rect x="409.5" y="20" width="6" height="160" rx="3" fill="#07090c"/>
+<rect x="399" y="56" width="27" height="24" rx="5" fill="#e8ebf0"/><rect x="399" y="66" width="27" height="2.5" fill="#5eead4"/>
+<rect x="450" y="0" width="2" height="200" fill="#0b0f14" opacity="0.9"/>
+<rect x="484.5" y="20" width="6" height="160" rx="3" fill="#07090c"/>
+<rect x="474" y="96" width="27" height="24" rx="5" fill="#e8ebf0"/><rect x="474" y="106" width="27" height="2.5" fill="#5eead4"/>
+</g>
+<rect x="64" y="86" width="64" height="5" rx="2.5" fill="url(#ac)"/>
+<text x="64" y="170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="4" fill="#f2f5f9">STRATA DECK</text>
+<text x="66" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#9aa7b8">Modular PC controller. Snap on the modules you need.</text>
+<text x="66" y="248" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2" fill="#5eead4">KEYS  ·  KNOB  ·  FADERS  ·  DISPLAY  ·  WINDOWS APP</text>
+</svg>
